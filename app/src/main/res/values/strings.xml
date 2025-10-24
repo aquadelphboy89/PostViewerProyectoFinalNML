@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PostViewer</string>
+    <string name="carga">Cargando....</string>
+    <string name="returntoList">Regresar a la lista</string>
+    <string name="retry">Reintentar</string>
+    <string name="list_post">Listado de post</string>
+    <string name="no_conexion">Mostrando contenido sin conexión</string>
+    <string name="detail_title">"Detalle del post: "</string>
+    <string name="userid">Id del usuario:</string>
+    <string name="descripcion">Descripción:</string>
+    <string name="no_posts">No hay posts para mostrar</string>
+</resources>
