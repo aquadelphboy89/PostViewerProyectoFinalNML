@@ -36,7 +36,11 @@ class PostRepositoryImpl(
         return try {
             val postsFromApi = apiService.getPosts()
             postDao.upsertAll(postsFromApi.map(Post::toEntity))
-            true
+            if (postsFromApi.isNotEmpty()) {
+                true
+            } else {
+                false
+            }
         } catch (e: Exception) {
             println("Error al refrescar los posts desde la API: ${e.message}")
             false
@@ -48,7 +52,11 @@ class PostRepositoryImpl(
         return try {
             val postFromApi = apiService.getPostById(id)
             postDao.upsertAll(postFromApi.let { listOfNotNull(it?.toEntity()) })
-            true
+            if (postFromApi != null) {
+                true
+            } else {
+                false
+            }
         } catch (e: Exception) {
             println("Error al refrescar los posts desde la API: ${e.message}")
             false
